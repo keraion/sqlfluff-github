@@ -42,9 +42,9 @@ SQLFluff project because of fairly tight coupling between the two.
 
 ## [SQLFluff VSCode extension](https://github.com/sqlfluff/vscode-sqlfluff)
 
-![.github/workflows/ci.yml](https://github.com/sqlfluff/vscode-sqlfluff/workflows/.github/workflows/ci.yml/badge.svg)
-[![Visual Studio Marketplace Version](https://vsmarketplacebadges.dev/version/sqlfluff.vscode-sqlfluff.svg)](https://marketplace.visualstudio.com/items?itemName=sqlfluff.vscode-sqlfluff)
-[![Open VSX Version](https://img.shields.io/open-vsx/v/sqlfluff/vscode-sqlfluff)](https://open-vsx.org/extension/sqlfluff/vscode-sqlfluff)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/sqlfluff/vscode-sqlfluff/ci.yml?logo=github&style=flat-square)](https://github.com/sqlfluff/vscode-sqlfluff/actions/workflows/ci.yml)
+[![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/sqlfluff.vscode-sqlfluff?style=flat-square&logo=Visual%20Studio%20Code)](https://marketplace.visualstudio.com/items?itemName=sqlfluff.vscode-sqlfluff)
+[![Open VSX Version](https://img.shields.io/open-vsx/v/sqlfluff/vscode-sqlfluff?style=flat-square)](https://open-vsx.org/extension/sqlfluff/vscode-sqlfluff)
 
 If you're developing SQL code within VSCode as your IDE, you may find our
 maintained VSCode extension helpful. This project is published on
