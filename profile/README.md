@@ -42,10 +42,14 @@ SQLFluff project because of fairly tight coupling between the two.
 
 ## [SQLFluff VSCode extension](https://github.com/sqlfluff/vscode-sqlfluff)
 
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/sqlfluff/vscode-sqlfluff/ci.yml?logo=github&style=flat-square)](https://github.com/sqlfluff/vscode-sqlfluff/actions/workflows/ci.yml)
+[![Visual Studio Marketplace Version](https://vsmarketplacebadges.dev/version/sqlfluff.vscode-sqlfluff.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=sqlfluff.vscode-sqlfluff)
+[![Open VSX Version](https://img.shields.io/open-vsx/v/sqlfluff/vscode-sqlfluff?style=flat-square)](https://open-vsx.org/extension/sqlfluff/vscode-sqlfluff)
+
 If you're developing SQL code within VSCode as your IDE, you may find our
 maintained VSCode extension helpful. This project is published on
 [OpenVSX as `vscode-sqlfluff`](https://open-vsx.org/extension/sqlfluff/vscode-sqlfluff)
-or on the [Visual Studio Marketplace as `dorzey.vscode-sqlfluff`](https://marketplace.visualstudio.com/items?itemName=dorzey.vscode-sqlfluff).
+or on the [Visual Studio Marketplace as `sqlfluff.vscode-sqlfluff`](https://marketplace.visualstudio.com/items?itemName=sqlfluff.vscode-sqlfluff).
 
 ## [SQLFluff Github Actions](https://github.com/sqlfluff/sqlfluff-github-actions)
 
@@ -64,7 +68,7 @@ contributions should be focussed there.
 # SQLFluff on Slack
 
 We have a fast-growing community
-[on Slack](https://join.slack.com/t/sqlfluff/shared_invite/zt-o1f4x0e8-pZzarAIlQmKj_6ZwD16w0g),
+[on Slack](https://join.slack.com/t/sqlfluff/shared_invite/zt-3qprhrisj-ClUo_1tLmYBzrVu5ZoDwIw),
 come and join us!
 
 # SQLFluff on Twitter
